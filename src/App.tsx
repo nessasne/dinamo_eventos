@@ -6,7 +6,7 @@ import {
   Lightbulb,
   Projector,
   Headphones,
-  Sliders,
+  Building2,
   Sparkles,
   ShieldCheck,
   Clock,
@@ -276,10 +276,10 @@ function About() {
           </h2>
           <div className="mt-6 space-y-4 text-muted-foreground">
             <p>
-              Com mais de 10 anos no mercado, a Dínamo Eventos nasceu para descomplicar a vida de
-              quem produz eventos. Rafael Adorno, nosso fundador, atuou por anos como técnico
-              audiovisual em grandes produções — até transformar essa expertise em uma operação
-              própria dedicada à execução impecável.
+              Com mais de 10 anos de mercado, a Dínamo Eventos nasceu para descomplicar a vida de
+              quem produz eventos. Trabalhamos com locação, instalação e montagem de sistemas de
+              som, iluminação e projeção para os mais diversos formatos — de festas corporativas e
+              casamentos a lançamentos de produto e festas de música eletrônica.
             </p>
             <p>
               Nossa filosofia é simples:{" "}
@@ -287,7 +287,8 @@ function About() {
                 a técnica deve ser invisível e funcional
               </span>
               . Você foca nos convidados, nos discursos, na celebração. Nós cuidamos de cada watt,
-              lúmen e pixel para que tudo funcione exatamente como precisa funcionar.
+              lúmen e pixel para que tudo funcione exatamente como precisa funcionar — sem perder a
+              excelência no atendimento e na entrega.
             </p>
           </div>
           <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -320,33 +321,33 @@ function Services() {
       img: somImg,
       title: "Sonorização Profissional",
       desc: "Sistemas de som dimensionados para cada ambiente. Áudio cristalino do primeiro ao último convidado, sem falhas ou interferências.",
-      items: ["Line arrays e sub-graves", "Microfones e headsets", "Mesa técnica calibrada"],
+      items: ["Line array e sub-graves portáteis", "Microfones e headsets", "Mesa técnica calibrada"],
     },
     {
       icon: Lightbulb,
       img: iluminacaoImg,
       title: "Iluminação Cênica",
       desc: "Uplights, moving heads e efeitos que criam atmosfera. Do romântico ao impactante — o design de luz certo para cada momento.",
-      items: ["Iluminação decorativa", "Moving heads e beams", "Programação em tempo real"],
+      items: ["Moving heads e beams", "Par LED para pista de dança", "Programação em tempo real"],
     },
     {
       icon: Projector,
       img: projecaoImg,
       title: "Projeção & Vídeo",
       desc: "Telões, projetores de alta luminosidade e switchers para apresentações corporativas, videowalls e transmissões impecáveis.",
-      items: ["Projetores de alta lúmens", "Telas de grande formato", "Switching de vídeo ao vivo"],
+      items: ["Projetores de alta lúmens", "Telões retráteis e painéis de LED", "Switching de vídeo ao vivo"],
     },
     {
       icon: Headphones,
       title: "CDJs & DJ Setup",
       desc: "Estrutura completa para DJs — CDJs de referência, mixers profissionais e controladores prontos para performance.",
-      items: ["CDJs padrão internacional", "Mixers e controladores", "Monitores de palco"],
+      items: ["CDJs, mixers e controladoras", "Toca-discos e DJ samplers", "Processadores de efeitos"],
     },
     {
-      icon: Sliders,
-      title: "Operação Técnica",
-      desc: "Equipe presente do início ao fim. Operadores de som, luz e vídeo garantindo que tudo aconteça no tempo certo.",
-      items: ["Operador de som ao vivo", "Direção de iluminação", "Suporte técnico full-time"],
+      icon: Building2,
+      title: "Sonorização Ambiente",
+      desc: "Instalação fixa de áudio para lojas, escritórios e espaços comerciais — cabeamento de alta qualidade e som uniforme em todos os ambientes.",
+      items: ["Caixas acústicas de embutir", "Cabeamento profissional", "Equalização de frequências"],
     },
     {
       icon: Wrench,
@@ -471,7 +472,7 @@ function Differentials() {
     {
       icon: Trophy,
       title: "10+ anos de expertise",
-      desc: "Rafael Adorno e equipe acumulam mais de uma década em produções sociais e corporativas.",
+      desc: "Nossa equipe acumula mais de uma década em produções sociais e corporativas.",
     },
     {
       icon: HeartHandshake,
@@ -692,7 +693,8 @@ function FinalCTA() {
               </div>
             </div>
             <div className="space-y-4 rounded-2xl border border-border bg-background/40 p-6">
-              <ContactRow icon={Phone} label="Telefone / WhatsApp" value="(11) 97700-5178" />
+              <ContactRow icon={Phone} label="WhatsApp" value="(11) 97700-5178" />
+              <ContactRow icon={Phone} label="Telefone Fixo" value="(11) 2021-6162" />
               <ContactRow icon={Mail} label="E-mail" value="rafael@dinamoeventos.com.br" />
               <ContactRow icon={Clock} label="Horário" value="Seg a Sex • 09h às 17h" />
               <ContactRow icon={Instagram} label="Instagram" value="@dinamo.eventos" />
